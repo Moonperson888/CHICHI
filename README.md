@@ -11,9 +11,9 @@ Lightweight, zero-external-dependency file extractor for Windows written in C++.
 * `.rar` (With Windows 11 (23H2+))
 
 ### Features
-* Lightweight extraction
-* Names the extracted folder after the archive
-* Automatically opens the extracted folder in File Explorer once finished extracting
+* Lightweight
+* Opens the file you just extracted
+* Open source
 
 ### How to Use
 1. Press `Win + R`, type `shell:sendto`, and press **Enter**.
