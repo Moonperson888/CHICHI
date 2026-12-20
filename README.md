@@ -14,6 +14,7 @@ Lightweight, zero-external-dependency file extractor for Windows written in C++.
 * Lightweight
 * Opens the file you just extracted
 * Open source
+* Uses zero external dependency's
 
 ### How to Use
 1. Press `Win + R`, type `shell:sendto`, and press **Enter**.
